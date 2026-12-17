@@ -222,22 +222,22 @@
       }
     }
   },
-  "2026-12-15": {
-    "report_date": "2026-12-16",
-    "ref_date": "2026-12-15",
-    "spy_mom": -2.37,
+  "2026-12-16": {
+    "report_date": "2026-12-17",
+    "ref_date": "2026-12-16",
+    "spy_mom": -2.61,
     "ranked": [
       "Health Care",
       "Energy",
       "Consumer Staples",
       "Real Estate",
-      "Materials",
       "Financials",
       "Utilities",
-      "Industrials",
+      "Materials",
       "Consumer Discretionary",
-      "Communication Services",
-      "Technology"
+      "Industrials",
+      "Technology",
+      "Communication Services"
     ],
     "prev_ranked": [
       "Technology",
@@ -256,10 +256,10 @@
       "MRNA",
       "BWIN",
       "INSM",
-      "REGN",
-      "ONC",
       "PANW",
-      "DFIN"
+      "ONC",
+      "REGN",
+      "MPC"
     ],
     "prev_m7": [
       "MRVL",
@@ -273,38 +273,38 @@
     "m7_detail": [
       {
         "sym": "MRNA",
-        "mom": 77.6,
-        "wt": 37.5
+        "mom": 70.7,
+        "wt": 35.5
       },
       {
         "sym": "BWIN",
-        "mom": 26.0,
-        "wt": 13.3
+        "mom": 24.0,
+        "wt": 12.8
       },
       {
         "sym": "INSM",
-        "mom": 21.6,
-        "wt": 11.2
-      },
-      {
-        "sym": "REGN",
-        "mom": 19.3,
-        "wt": 10.1
-      },
-      {
-        "sym": "ONC",
-        "mom": 18.6,
-        "wt": 9.8
+        "mom": 22.4,
+        "wt": 12.1
       },
       {
         "sym": "PANW",
-        "mom": 17.1,
-        "wt": 9.1
+        "mom": 19.1,
+        "wt": 10.5
       },
       {
-        "sym": "DFIN",
-        "mom": 16.7,
-        "wt": 8.9
+        "sym": "ONC",
+        "mom": 18.5,
+        "wt": 10.2
+      },
+      {
+        "sym": "REGN",
+        "mom": 18.4,
+        "wt": 10.2
+      },
+      {
+        "sym": "MPC",
+        "mom": 15.5,
+        "wt": 8.7
       }
     ],
     "top3": [
@@ -316,8 +316,8 @@
       "Health Care": [
         "MRNA",
         "INSM",
-        "REGN",
-        "ONC"
+        "ONC",
+        "REGN"
       ],
       "Energy": [
         "MPC",
@@ -335,133 +335,133 @@
     "sector_detail": {
       "Health Care": {
         "champ": "IBB",
-        "score": 20.9,
+        "score": 20.0,
         "stocks": [
           {
             "sym": "MRNA",
-            "mom": 77.6
+            "mom": 70.7
           },
           {
             "sym": "INSM",
-            "mom": 21.6
-          },
-          {
-            "sym": "REGN",
-            "mom": 19.3
+            "mom": 22.4
           },
           {
             "sym": "ONC",
-            "mom": 18.6
+            "mom": 18.5
+          },
+          {
+            "sym": "REGN",
+            "mom": 18.4
           }
         ]
       },
       "Energy": {
         "champ": "XLE",
-        "score": 9.3,
+        "score": 9.2,
         "stocks": [
           {
             "sym": "MPC",
-            "mom": 16.1
+            "mom": 15.5
           },
           {
             "sym": "VLO",
-            "mom": 14.8
+            "mom": 15.4
           },
           {
             "sym": "PSX",
-            "mom": 14.2
+            "mom": 13.9
           },
           {
             "sym": "COP",
-            "mom": 5.3
+            "mom": 4.7
           }
         ]
       },
       "Consumer Staples": {
         "champ": "XLP",
-        "score": 9.2,
+        "score": 8.1,
         "stocks": [
           {
             "sym": "TGT",
-            "mom": 7.7
+            "mom": 6.7
           },
           {
             "sym": "KO",
-            "mom": 5.6
+            "mom": 5.9
           },
           {
             "sym": "PG",
-            "mom": 5.5
+            "mom": 5.0
           },
           {
             "sym": "COST",
-            "mom": 3.8
+            "mom": 3.0
           }
         ]
       },
       "Real Estate": {
         "champ": "XLRE",
-        "score": 3.5,
+        "score": 3.9,
         "stocks": [
           {
             "sym": "WELL",
-            "mom": 6.3
-          },
-          {
-            "sym": "VTR",
-            "mom": 2.8
+            "mom": 5.9
           },
           {
             "sym": "EXR",
-            "mom": 2.8
+            "mom": 2.6
+          },
+          {
+            "sym": "VTR",
+            "mom": 2.0
           },
           {
             "sym": "SPG",
-            "mom": 2.6
-          }
-        ]
-      },
-      "Materials": {
-        "champ": "XLB",
-        "score": 0.8,
-        "stocks": [
-          {
-            "sym": "ECL",
-            "mom": 4.3
-          },
-          {
-            "sym": "SHW",
-            "mom": 2.6
-          },
-          {
-            "sym": "APD",
-            "mom": 1.7
-          },
-          {
-            "sym": "NEM",
-            "mom": 0.1
+            "mom": 1.8
           }
         ]
       },
       "Financials": {
         "champ": "KIE",
-        "score": 0.2,
+        "score": -0.9,
         "stocks": [
           {
             "sym": "BWIN",
-            "mom": 26.0
+            "mom": 24.0
           },
           {
             "sym": "SKWD",
-            "mom": 7.6
-          },
-          {
-            "sym": "KMPR",
-            "mom": 5.2
+            "mom": 6.9
           },
           {
             "sym": "THG",
-            "mom": 5.1
+            "mom": 4.7
+          },
+          {
+            "sym": "KMPR",
+            "mom": 3.2
+          }
+        ]
+      },
+      "Utilities": {
+        "champ": "XLU",
+        "score": -1.2,
+        "stocks": [
+          {
+            "sym": "ED",
+            "mom": 2.8
+          },
+          {
+            "sym": "WEC",
+            "mom": 0.8
+          },
+          {
+            "sym": "DUK",
+            "mom": 0.7
+          },
+          {
+            "sym": "SO",
+            "mom": -0.2
           }
         ]
       }
@@ -469,39 +469,39 @@
     "macro": {
       "10Y 국채": {
         "sym": "^TNX",
-        "price": 4.86,
-        "chg1d": 0.0,
-        "chg3d": -1.42
+        "price": 4.89,
+        "chg1d": 1.16,
+        "chg3d": 0.25
       },
       "달러인덱스": {
         "sym": "DX-Y.NYB",
-        "price": 105.92,
-        "chg1d": 0.0,
-        "chg3d": 0.24
+        "price": 106.47,
+        "chg1d": 0.71,
+        "chg3d": 0.91
       },
       "USD/KRW": {
         "sym": "KRW=X",
-        "price": 1323.24,
-        "chg1d": -0.01,
-        "chg3d": 0.47
+        "price": 1340.89,
+        "chg1d": 1.33,
+        "chg3d": 1.13
       },
       "WTI 원유": {
         "sym": "CL=F",
-        "price": 76.08,
-        "chg1d": -1.86,
-        "chg3d": -7.12
+        "price": 79.13,
+        "chg1d": 4.01,
+        "chg3d": 2.5
       },
       "금": {
         "sym": "GC=F",
-        "price": 3738.1,
-        "chg1d": 1.31,
-        "chg3d": -0.21
+        "price": 3689.6,
+        "chg1d": -1.3,
+        "chg3d": -1.45
       },
       "SPY": {
         "sym": "SPY",
-        "price": 697.43,
+        "price": 688.57,
         "chg1d": 0.0,
-        "chg3d": -0.86
+        "chg3d": -2.37
       }
     }
   }
