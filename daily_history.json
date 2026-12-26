@@ -222,19 +222,19 @@
       }
     }
   },
-  "2026-12-24": {
-    "report_date": "2026-12-25",
-    "ref_date": "2026-12-24",
-    "spy_mom": 0.36,
+  "2026-12-25": {
+    "report_date": "2026-12-26",
+    "ref_date": "2026-12-25",
+    "spy_mom": 0.61,
     "ranked": [
       "Energy",
       "Health Care",
       "Consumer Staples",
       "Real Estate",
-      "Communication Services",
       "Technology",
-      "Utilities",
+      "Communication Services",
       "Financials",
+      "Utilities",
       "Consumer Discretionary",
       "Materials",
       "Industrials"
@@ -257,9 +257,9 @@
       "PLTR",
       "PANW",
       "REGN",
-      "CRWD",
       "INSM",
-      "VLO"
+      "CRWD",
+      "ONC"
     ],
     "prev_m7": [
       "MRVL",
@@ -273,38 +273,38 @@
     "m7_detail": [
       {
         "sym": "MRNA",
-        "mom": 83.3,
-        "wt": 40.0
+        "mom": 85.8,
+        "wt": 40.9
       },
       {
         "sym": "PLTR",
-        "mom": 27.4,
-        "wt": 13.1
+        "mom": 30.1,
+        "wt": 14.2
       },
       {
         "sym": "PANW",
-        "mom": 22.6,
-        "wt": 10.7
+        "mom": 21.2,
+        "wt": 9.9
       },
       {
         "sym": "REGN",
-        "mom": 19.2,
-        "wt": 9.1
-      },
-      {
-        "sym": "CRWD",
-        "mom": 19.1,
+        "mom": 19.6,
         "wt": 9.1
       },
       {
         "sym": "INSM",
-        "mom": 19.1,
-        "wt": 9.0
+        "mom": 19.0,
+        "wt": 8.8
       },
       {
-        "sym": "VLO",
-        "mom": 18.9,
-        "wt": 9.0
+        "sym": "CRWD",
+        "mom": 18.6,
+        "wt": 8.6
+      },
+      {
+        "sym": "ONC",
+        "mom": 18.4,
+        "wt": 8.5
       }
     ],
     "top3": [
@@ -314,9 +314,9 @@
     ],
     "sector_top4": {
       "Energy": [
-        "VLO",
         "MPC",
         "PSX",
+        "VLO",
         "COP"
       ],
       "Health Care": [
@@ -329,91 +329,91 @@
         "KR",
         "PG",
         "KO",
-        "TGT"
+        "COST"
       ]
     },
     "sector_detail": {
       "Energy": {
         "champ": "XLE",
-        "score": 19.2,
+        "score": 20.2,
         "stocks": [
           {
-            "sym": "VLO",
-            "mom": 18.9
-          },
-          {
             "sym": "MPC",
-            "mom": 17.6
+            "mom": 16.5
           },
           {
             "sym": "PSX",
-            "mom": 17.3
+            "mom": 16.5
+          },
+          {
+            "sym": "VLO",
+            "mom": 16.4
           },
           {
             "sym": "COP",
-            "mom": 9.0
+            "mom": 9.4
           }
         ]
       },
       "Health Care": {
         "champ": "IBB",
-        "score": 18.7,
+        "score": 18.4,
         "stocks": [
           {
             "sym": "MRNA",
-            "mom": 83.3
+            "mom": 85.8
           },
           {
             "sym": "REGN",
-            "mom": 19.2
+            "mom": 19.6
           },
           {
             "sym": "INSM",
-            "mom": 19.1
+            "mom": 19.0
           },
           {
             "sym": "ONC",
-            "mom": 17.9
+            "mom": 18.4
           }
         ]
       },
       "Consumer Staples": {
         "champ": "XLP",
-        "score": 10.7,
+        "score": 11.6,
         "stocks": [
           {
             "sym": "KR",
-            "mom": 6.2
+            "mom": 7.0
           },
           {
             "sym": "PG",
-            "mom": 5.7
+            "mom": 6.8
           },
           {
             "sym": "KO",
-            "mom": 5.7
+            "mom": 6.0
           },
           {
-            "sym": "TGT",
+            "sym": "COST",
             "mom": 5.4
           }
         ]
       },
       "Real Estate": {
         "champ": "XLRE",
-        "score": 8.2,
+        "score": 9.5,
         "stocks": [
           {
-            "sym": "WELL",
-            "mom": 6.1
+            "sym": "AMT",
+            "mom": 7.1
           },
           {
             "sym": "CCI",
-            "mom": 5.5
+            "mom": 7.0
           },
           {
-            "sym": "AMT",
-            "mom": 5.5
+            "sym": "WELL",
+            "mom": 6.3
           },
           {
             "sym": "EXR",
@@ -421,47 +421,47 @@
           }
         ]
       },
-      "Communication Services": {
-        "champ": "XLC",
-        "score": 4.3,
-        "stocks": [
-          {
-            "sym": "META",
-            "mom": 13.1
-          },
-          {
-            "sym": "DIS",
-            "mom": 10.7
-          },
-          {
-            "sym": "OMC",
-            "mom": 7.7
-          },
-          {
-            "sym": "CMCSA",
-            "mom": 7.4
-          }
-        ]
-      },
       "Technology": {
         "champ": "IGV",
-        "score": 4.2,
+        "score": 6.5,
         "stocks": [
           {
             "sym": "PLTR",
-            "mom": 27.4
+            "mom": 30.1
           },
           {
             "sym": "PANW",
-            "mom": 22.6
+            "mom": 21.2
           },
           {
             "sym": "CRWD",
-            "mom": 19.1
+            "mom": 18.6
           },
           {
             "sym": "FTNT",
-            "mom": 15.9
+            "mom": 14.4
+          }
+        ]
+      },
+      "Communication Services": {
+        "champ": "XLC",
+        "score": 6.2,
+        "stocks": [
+          {
+            "sym": "META",
+            "mom": 13.5
+          },
+          {
+            "sym": "DIS",
+            "mom": 12.3
+          },
+          {
+            "sym": "OMC",
+            "mom": 8.5
+          },
+          {
+            "sym": "CMCSA",
+            "mom": 7.8
           }
         ]
       }
@@ -499,9 +499,9 @@
       },
       "SPY": {
         "sym": "SPY",
-        "price": 734.44,
-        "chg1d": 0.0,
-        "chg3d": 0.4
+        "price": 740.23,
+        "chg1d": 0.79,
+        "chg3d": 1.2
       }
     }
   }
